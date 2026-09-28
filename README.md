@@ -8,22 +8,6 @@
 - [github.com/egecelikci.keys](https://github.com/egecelikci.keys)
 - [meta.sr.ht/~egecelikci.keys](https://meta.sr.ht/~egecelikci.keys)
 
-### authentication
-
-#### public authentication key of bilgisayar
-
-```text
-ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIPaYomkrkg+WhBBuHrrPqCxqB2GRhqmLt5DJzQkjwalD
-SHA256:TWsRn9tVypISAdtSi1OgpmEuGIEEGVZHpOpp8oW7W+g
-```
-
-#### public authentication key of telefon
-
-```text
-ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIOLDNi3uml+sIXth4B9rQslnqW3gc+yi6HesuveBisVs
-SHA256:ib7FCqCTFCAbsqZMh2f/HO0oAEVuhUN14AnkYSwbkz0
-```
-
 ### signing
 
 this repo is pushed to [Forgejo](https://git.celikci.me/egecelikci/egecelikci), [Codeberg](https://codeberg.org/egecelikci/egecelikci), [GitHub](https://github.com/egecelikci/egecelikci) & [sourcehut](https://git.sr.ht/~egecelikci/egecelikci). all four repositories should be identical and show commits signed with one of the keys below
