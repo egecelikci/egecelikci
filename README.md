@@ -41,3 +41,10 @@ SHA256:vTcqXW1b3WaQYtLRhr5MBH1MoCWfivG/pcRKOhvHdOg
 ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIF2XufuZr7u5/Yj4/qbkOBr7pbM3kCYQ6rlIKCPST5q3
 SHA256:jxjLBvJOoot2eFpcwjjD8uyolNQjWwWEJhKzrmN95ew
 ```
+
+#### public signing key of sunucu
+
+```text
+ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAINm7ctoYtcljx4VxOkyBR6Hd7LTeYcKXeSoCHBurN9Li
+SHA256:nX5UW7ppJ0ZxjVSU2zjz5mTks/Pv4GxfDJYDcLcGy5Y
+```
